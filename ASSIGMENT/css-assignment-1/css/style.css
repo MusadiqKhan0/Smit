@@ -1,0 +1,30 @@
+body {
+  background-color: rgb(135, 47, 47, 0.1);
+}
+.container {
+  width: 600px;
+  height: 300px;
+
+  color: rgb(47, 10, 10);
+  opacity: 0.8;
+  background-image: url(../images/Gallery1.jpg);
+  background-repeat: no-repeat;
+  background-repeat: repeat;
+  background-repeat: repeat-x;
+  background-repeat: repeat-y;
+  /* Background Attachment */
+  background-attachment: fixed;
+  background-attachment: scroll;
+  /* background sixe */
+  background-size: cover;
+  background-size: contain;
+  background-size: auto;
+  /* background position */
+  background-position: center;
+  background-position: top;
+  background-position: left;
+  background-position: right;
+  background-position: bottom left;
+  background-position: bottom right;
+  background-position: 40% 10%;
+}

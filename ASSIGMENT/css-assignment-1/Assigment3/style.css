@@ -1,0 +1,81 @@
+body {
+  background-color: lightgreen;
+  min-height: 10vh;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: top 60px;
+}
+.contact-container {
+  width: 100%;
+  background-color: white;
+  max-width: 250px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgb(0 0 0.1);
+}
+h1 {
+  text-align: center;
+  font-size: larger;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: black;
+}
+.form-group {
+  margin-bottom: 20px;
+}
+label {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+input,
+textare {
+  width: 100%;
+  padding: 10px;
+  font-size: 10px;
+  border: 1px solid white;
+  border-radius: 10px;
+  outline: none;
+  background-color: white;
+  transition: 0.3s;
+}
+input:focus,
+textarea:focus {
+  border-color: purple;
+  outline: 3px solid rgba(123, 44, 191, 0.2);
+}
+textarea {
+  height: 15-px;
+  resize: vertical;
+}
+
+button {
+  width: 80%;
+  padding: 10px;
+  align-items: center;
+  border: none;
+  border-radius: 10px;
+  background-color: blueviolet;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.button:hover {
+  background-color: #5a189a;
+}
+button:focus {
+  outline: 3px solid rgba(120, 44, 1910.4);
+  outline-offset: 5px;
+}
+body {
+  padding: 25px 20px;
+}
+.contact-container {
+  padding: 25 15;
+}

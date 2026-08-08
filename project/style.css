@@ -1,0 +1,75 @@
+ .navbar{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 20px 60px;
+ }
+ 
+ 
+ .logo img{
+    height: 150px;
+    width: 130px;
+    margin-left: 100px;
+
+
+}
+.menu  {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+    
+}
+.menu a {
+         margin-left: auto;
+         flex-direction: row;
+
+}
+
+.phone-button{
+    color: white;
+    background-color: black
+}
+.hero img{
+    width: 1300px;
+    height: 400px;
+
+}
+
+
+.content{
+    position: absolute;
+    top: 200px;
+    left: 50px;
+    
+}
+.content h1{
+    font-size: 40px;
+    margin-top: ;
+}
+.content p {
+    font-size: 20px;
+    max-width: 450px;
+}
+.learn  button{
+    color: white;
+    background-color: blue
+    
+    
+    
+     
+}
+.project h2 {
+    text-align: center;
+    justify-content: center;
+    
+
+}
+
+img{
+    width: 500px;
+    height: 300px;
+    flex-direction: row;
+    gap: 60px;
+    justify-content: center;
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>link in class</title>
+    <style>
+      /* link it have three state */
+      /* link visted  active */
+      /* default link color :blue */
+      /* default vasited link color : purple*/
+      /* default active link color : red*/
+      .google:link {
+        color: red;
+        text-decoration: none;
+        border: 1px;
+        padding: 3px;
+        box-shadow: 1px 1px 5px;
+      }
+      .google:link {
+        color: black;
+        text-decoration: none;
+      }
+      .google:hover {
+        /* box-shadow: none; */
+        border-radius: 10px;
+        text-shadow: 5px 8px 10px;
+        text-decoration: underline;
+      }
+
+      .linkedin:visited {
+        color: blue;
+        box-shadow: 1px 1px 5px;
+        border-radius: 10px;
+      }
+      .linkesdin:hover {
+        box-shadow: none;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="google" href="https://www.google.com/" target="blank">google</a>
+    <a class="linkedin" href="linkdin.com/" target="_blank">linkdin</a>
+  </body>
+</html>

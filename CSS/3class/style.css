@@ -1,0 +1,10 @@
+.contaianer {
+ background-image: url(./Hero.jpg);
+ width: 1000px;
+ height: 800px;
+ background-attachment: fixed;
+ background-repeat: no-repeat;
+ background-size: cover;
+ /* background-size: auto; */
+
+ 

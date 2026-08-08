@@ -1,0 +1,95 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: red;
+}
+header {
+  text-align: center;
+  box-shadow: 0 2px 8px yellow;
+  padding: 20px;
+}
+header h1 {
+  margin: bottom 20px;
+  text-align: center;
+}
+
+.categories {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.item {
+  text-align: center;
+}
+.item img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: blue;
+  padding: 5px;
+}
+.item p {
+  margin-top: 7px;
+  font-weight: bold;
+}
+.banner {
+  margin: 20px;
+  text-align: center;
+}
+.banner img {
+  width: 400px;
+  height: 300px;
+}
+table {
+  width: 100px;
+  border-collapse: collapse;
+  background: white;
+}
+table,
+th,
+td {
+  border: 1px solid black;
+}
+th {
+  background: #d81b60;
+  color: white;
+  padding: 12px;
+}
+td {
+  text-align: center;
+  padding: 12px;
+}
+span {
+  color: red;
+  font-weight: bold;
+}
+.about {
+  margin: 30px;
+}
+.about h2 {
+  margin: bottom 10px;
+}
+.festival {
+  margin: 30px;
+}
+.festival ul {
+  margin-top: 10px;
+  margin-left: 30px;
+}
+.payment {
+  margin: 30px;
+}
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
